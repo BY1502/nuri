@@ -1,0 +1,33 @@
+.program-card .card-image-placeholder {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #FFE66D, #B8D954);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.program-category {
+  display: inline-block;
+  background: #fff3e0;
+  color: #e65100;
+  padding: 2px 10px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  margin-bottom: 6px;
+}
+
+.program-title {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.program-desc {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.6;
+  white-space: pre-line;
+}
